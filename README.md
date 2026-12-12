@@ -1,6 +1,6 @@
 # Campus Mart Assistant (HCCDA-AI Final Lab 2)
 
-**Name:** Muhammad Hanzala
+**Name:** M Abdullah
 
 A customer assistant for the Campus Mart supermarket, built with LangChain.
 
